@@ -1,7 +1,7 @@
-The Spark ECS library works with SparkR by providing a data source that produces a `SparkDataFrame`.  There are a few ways to create a data frame for a given bucket, discussed in the following sections.
+The Spark ECS library works with SparkR by providing a data source that produces a SparkDataFrame.  There are a few ways to create a data frame for a given bucket, discussed in the following sections.
 
 ## Using `read.df`
-The `read.df` function ([ref](http://spark.apache.org/docs/latest/api/R/read.df.html)) reads in a dataset from a data source as a `SparkDataFrame`.  Use the `s3` data source to access a bucket's metadata.
+The `read.df` function ([ref](http://spark.apache.org/docs/latest/api/R/read.df.html)) reads in a dataset from a data source as a SparkDataFrame.  Use the `s3` data source to access a bucket's metadata.
 
 For example:
 ```r
@@ -34,7 +34,7 @@ sql("
 df <- sql("SELECT * FROM bucket1 WHERE myinteger > 0")
 ``` 
 
-Note that the `tableToDF` function ([ref](http://spark.apache.org/docs/latest/api/R/tableToDF.html)) may also be used to create a `SparkDataFrame` directly:
+Note that the `tableToDF` function ([ref](http://spark.apache.org/docs/latest/api/R/tableToDF.html)) may also be used to create a SparkDataFrame directly:
 ```
 df <- tableToDF("bucket1")
 ```
