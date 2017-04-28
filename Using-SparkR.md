@@ -20,13 +20,13 @@ The Spark ECS library works with SparkR by providing a data source that produces
 The `read.df` function ([ref](http://spark.apache.org/docs/latest/api/R/read.df.html)) reads in a dataset from a data source as a SparkDataFrame.  Use the `s3` data source to access a bucket's metadata.  For example:
 ```r
 # create a SparkDataFrame for the bucket
-df <- read.df(NULL, "s3", bucket = "<name>", endpoint = "<ECS address>", identity = "...", secretKey = "...")
+df <- read.df(NULL, "s3", bucket = "<name>", endpoint = "http://...", identity = "...", secretKey = "...")
 
 # print the schema of the frame for illustration purposes
 printSchema(df)
 
 # Filter the bucket to show objects with metadata 'myinteger' greater than 0
-head(filter(df, "myinteger > 0"))
+showDF(filter(df, "myinteger > 0"))
 ```
 
 More information in the [SparkR documentation](http://spark.apache.org/docs/latest/sparkr.html#from-data-sources).
