@@ -4,6 +4,7 @@
 Prerequisites:
  - R ([download instructions](https://cran.r-project.org/))
  - Spark 2.x
+ - ECS 3.x
 
 Launch the SparkR shell with an additional package, the Spark ECS library:
 ```
